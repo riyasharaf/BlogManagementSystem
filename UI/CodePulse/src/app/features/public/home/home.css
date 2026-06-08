@@ -1,0 +1,45 @@
+.blog-card {
+    overflow: hidden;
+    border-radius: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background-color: #fff;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.blog-image {
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.blog-card:hover .blog-image {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    line-height: 1.5;
+}
+
+.card-text {
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 500;
+}
+
+body {
+    background-color: #f5f7fb;
+}

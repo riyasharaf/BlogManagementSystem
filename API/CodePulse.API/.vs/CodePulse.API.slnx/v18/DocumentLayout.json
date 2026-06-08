@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\repository\\implementation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\implementation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\repository\\interface\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\interface\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\migrations\\authdb\\20260525074328_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\migrations\\authdb\\20260525074328_initial migration for auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\models\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\models\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\codepulse.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\codepulse.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\repository\\implementation\\blogpostrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\implementation\\blogpostrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|c:\\users\\dell\\onedrive\\desktop\\codepulse\\api\\codepulse.api\\codepulse.api\\repository\\interface\\iblogpostrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{872E303A-F094-4EDD-0246-802F58C17A05}|CodePulse.API\\CodePulse.API.csproj|solutionrelative:codepulse.api\\repository\\interface\\iblogpostrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Implementation\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\Implementation\\TokenRepository.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Implementation\\TokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\Implementation\\TokenRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:06:53.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Program.cs",
+              "RelativeToolTip": "CodePulse.API\\Program.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwv2AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:00:02.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:24:00.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Interface\\ITokenRepository.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\Interface\\ITokenRepository.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Interface\\ITokenRepository.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\Interface\\ITokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:20:37.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:46:53.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTOs\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\RegisterRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTOs\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:25:37.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "CodePulse.API\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:10:44.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\AuthDBContext.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Data\\AuthDBContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Data\\AuthDBContext.cs",
+              "RelativeToolTip": "CodePulse.API\\Data\\AuthDBContext.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAADwvz8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:05:40.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "CodePulse.API\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAwwIkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:13:36.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginResponsedto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\LoginResponsedto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTOs\\LoginResponsedto.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\LoginResponsedto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTOs\\LoginResponsedto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:10:22.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:49:22.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Models\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Models\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "CodePulse.API\\Models\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:49:56.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260525074328_Initial Migration for Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\20260525074328_Initial Migration for Auth.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Migrations\\AuthDB\\20260525074328_Initial Migration for Auth.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Migrations\\AuthDB\\20260525074328_Initial Migration for Auth.cs",
+              "RelativeToolTip": "CodePulse.API\\Migrations\\AuthDB\\20260525074328_Initial Migration for Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:43:29.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CodePulse.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T06:17:18.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CodePulse.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\appsettings.json",
+              "RelativeToolTip": "CodePulse.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T06:15:17.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CodePulse.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\CodePulse.API.csproj",
+              "RelativeDocumentMoniker": "CodePulse.API\\CodePulse.API.csproj",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\CodePulse.API.csproj",
+              "RelativeToolTip": "CodePulse.API\\CodePulse.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-25T05:18:50Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IBlogPostRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Interface\\IBlogPostRepo.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\Interface\\IBlogPostRepo.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Interface\\IBlogPostRepo.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\Interface\\IBlogPostRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:24:49.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BlogPostRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Implementation\\BlogPostRepo.cs",
+              "RelativeDocumentMoniker": "CodePulse.API\\Repository\\Implementation\\BlogPostRepo.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\CodePulse\\API\\CodePulse.API\\CodePulse.API\\Repository\\Implementation\\BlogPostRepo.cs",
+              "RelativeToolTip": "CodePulse.API\\Repository\\Implementation\\BlogPostRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:25:34.966Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
